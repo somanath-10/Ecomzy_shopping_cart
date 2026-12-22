@@ -28,7 +28,7 @@ const Product = ({item}) => {
         <p className="text-[13px]">{itemDesc}...</p>
       </div>
       <div>
-        <img src={item.image} className="w-[140px] h-[180px] mx-auto" />
+        <img src={item.image} alt={item.title} className="w-[140px] h-[180px] mx-auto" />
       </div>
       <div className="flex justify-between items-center mt-[1rem]">
         <p className="text-[#10c263] text-[16px] font-semibold">${item.price}</p>

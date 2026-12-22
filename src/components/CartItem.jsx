@@ -16,14 +16,14 @@ const CartItem = ({cartItem}) => {
 
   return (
     <div>
-      <div className='flex gap-[3rem]'>
-      <div>
-        <img src={cartItem.image} className='w-[200px] h-[150px]' />
+      <div className='flex gap-4 sm:gap-[3rem]'>
+      <div className='shrink-0'>
+        <img src={cartItem.image} alt={cartItem.title} className='w-[100px] sm:w-[200px] h-[150px] object-contain' />
       </div>
-      <div className='flex flex-col gap-4'>
+      <div className='flex flex-col gap-4 min-w-0'>
         <h2 className='font-semibold text-[18px]'>{cartItem.title}</h2>
         <h2 className='text-[15px]'>{itemDesc}...</h2>
-        <div className='flex justify-between w-[22rem]'>
+        <div className='flex justify-between w-full max-w-[22rem]'>
           <p className='text-[#126e3b] font-bold'>${cartItem.price}</p>
           <button className='w-[25px] h-[25px] rounded-full bg-[#fc8c86] flex items-center justify-center hover:scale-110 transition-all duration-200'><AiFillDelete className='text-[#b50e05]' onClick={removeItem} /></button>
         </div>

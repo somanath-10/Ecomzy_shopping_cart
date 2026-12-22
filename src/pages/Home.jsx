@@ -30,10 +30,10 @@ const Home = () => {
   },[]);
 
   return (
-    <div className="w-[1000px] mx-auto mt-[100px] flex flex-wrap gap-[20px] mb-[30px]">
+    <div className="w-full max-w-[1032px] px-4 mx-auto mt-[100px] flex flex-wrap justify-center gap-[20px] mb-[30px]">
       {
         loading ? (<Spinner/>) : 
-        items.length > 0 ? (items.map((item) => <Product key={item.id} item={item} />)) : (<div className="absolute top-[48rem] left-[48rem]">No Data Found</div>)
+        items.length > 0 ? (items.map((item) => <Product key={item.id} item={item} />)) : (<div className="w-full text-center mt-[30vh]">No Data Found</div>)
       }
     </div>
   );
